@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conecta-News</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+      body {
+        background: url('https://us.123rf.com/450wm/peshkov/peshkov2205/peshkov220500160/185395508-creative-glowing-blue-breaking-news-pattern-background-with-globe-headline-communication-and.jpg') no-repeat center center fixed;
+        background-size: cover;
+      }
+
+      header {
+        background-color: #001a4d;
+      }
+
+      .navbar-brand {
+        font-weight: 600;
+        font-size: 1rem;
+        color: #fff !important;
+      }
+
+      .navbar-nav {
+        background-color: #fff;
+        border-radius: 30px;
+        padding: 6px 12px;
+      }
+
+      .nav-link {
+        color: #001a4d !important;
+        font-weight: 600;
+        text-transform: uppercase;
+        margin: 0 8px;
+        transition: color 0.3s ease;
+      }
+
+      .nav-link:hover {
+        color: #003399 !important;
+        text-decoration: underline;
+      }
+
+      .logo-area {
+        text-align: center;
+        margin-top: 40px;
+        margin-bottom: 40px;
+        color: #fff;
+        padding: 0 10px;
+      }
+
+      .logo-area h2 {
+        font-size: 2rem;
+        font-weight: 600;
+        letter-spacing: 2px;
+      }
+
+      .logo-area h1 {
+        font-size: 3rem;
+        font-weight: 800;
+        letter-spacing: 3px;
+      }
+
+      .logo-area p {
+        font-size: 1.1rem;
+        font-style: italic;
+      }
+
+      h3 {
+        color: #fff;
+        font-weight: 700;
+      }
+
+      h1, h2, h3 {
+        word-wrap: break-word;
+        text-align: center;
+      }
+
+      p {
+        font-size: clamp(0.9rem, 2vw, 1.1rem);
+      }
+
+      .card-group .card {
+        border: none;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+        margin: 0 10px;
+      }
+      
+      .card-body {
+        color: #000;
+      }
+
+      .card-footer {
+        background-color: #fff;
+        border-top: none;
+      }
+
+      .card.mb-3 {
+        background-color: rgba(255,255,255,0.95);
+        border-radius: 10px;
+        box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+      }
+
+      .card-img-top {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+      }
+
+      footer {
+        background-color: #001a4d;
+        color: #fff;
+      }
+    </style>
+  </head>
+
+  <body class="d-flex flex-column min-vh-100">
+
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark py-3">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">NotíciasConectaNews</a>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav">
+              <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+              <li class="nav-item"><a class="nav-link" href="category.html">CATEGORY</a></li>
+              <li class="nav-item"><a class="nav-link" href="search.html">SEARCH</a></li>
+              <li class="nav-item"><a class="nav-link" href="login.html">LOGIN</a></li>
+              <li class="nav-item"><a class="nav-link" href="profile.html">PROFILE</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-grow-1 container my-5">
+
+      <div class="logo-area">
+        <h2>CONECTA</h2>
+        <h1>NEWS</h1>
+        <p>Bem-vindo ao portal de notícias ConectaNews</p>
+      </div>
+
+      <h3 class="text-start ms-4 mt-5 mb-3">Destaques</h3>
+      <div class="card-group">
+        <div class="card">
+          <img src="https://static.poder360.com.br/2025/09/Armamento-China-Desfile-1080-848x477.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Armas Nucleares</h5>
+            <p class="card-text">O país X citou em determinado momento que se tal país Y continuasse com a afronta, determinariam o uso necessário de armas nucleares.</p>
+          </div>
+          <div class="card-footer">
+            <small class="text-body-secondary">Publicado há 2 dias</small>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://assets.brasildefato.com.br/2024/09/image_processing20220306-6331-i2vb6m.jpeg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Guerras Prolongadas</h5>
+            <p class="card-text">As guerras estão sendo prolongadas por muito tempo, gerando assim, mais mortes inocentes e deixando muitas pessoas vulneráveis.</p>
+          </div>
+          <div class="card-footer">
+            <small class="text-body-secondary">Publicado há 2 semanas</small>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/30ce/live/bd691020-b3e4-11f0-b2a1-6f537f66f9aa.jpg.webp" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Mudança de Tempo</h5>
+            <p class="card-text">Vem ai chuva com suposto granizo, chuva forte com ventos de até 120km. A temperatura vai cair para 10 graus na parte da manhã e 2 graus na parte da noite.</p>
+          </div>
+          <div class="card-footer">
+            <small class="text-body-secondary">Publicado há 2 horas</small>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="text-start ms-4 mt-5 mb-3">Últimas Notícias</h3>
+      <div class="card-group">
+        <div class="card">
+          <img src="https://s2-g1.glbimg.com/zBgy3lZjDd1I5Yn0flCRHi3yr-4=/0x0:800x450/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/F/X/BRs6IZStO8XYru2FX7bA/32740f10-b66e-11f0-bb84-5d792dcc8544.jpg.webp" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Tumba de Tutancâmon</h5>
+            <p class="card-text">O novo museu exibirá todos os artefatos descobertos por Howard Carter e sua equipe na tumba de Tutancâmon.</p>
+          </div>
+          <div class="card-footer">
+            <small class="text-body-secondary">Publicado há 4 horas</small>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://s2-g1.glbimg.com/3totafeZKyWuEKggtxaSM_carBo=/0x0:2000x1333/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/o/B/QeYmIyTS6TZ70IGAthng/ato20231229065.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Mega da Virada</h5>
+            <p class="card-text">Segundo a Caixa Econômica Federal, valor pode ultrapassar R$ 1 bilhão, dependendo do volume arrecadado com as apostas. Sorteio será realizado em 31 de dezembro.</p>
+          </div>
+          <div class="card-footer">
+            <small class="text-body-secondary">Publicado há 15 horas</small>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://s2-g1.glbimg.com/nvc6_rDiNSNTm03EMShu6Sh9q7o=/0x0:2048x1365/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/o/i/MOBBTkTtqkqZ7UJakwrQ/54894239291-40a7effdc8-k.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Lula inaugura ampliação de aeroporto e de Terminal Portuário que receberá navios transatlânticos na COP 30</h5>
+            <p class="card-text">Melhoria do Aeroporto internacional de Belém e requalificação do Terminal Portuário de Outeiro foram feitas para receber milhares de pessoas na capital paraense durante a COP.</p>
+          </div>
+          <div class="card-footer">
+            <small class="text-body-secondary">Publicado há 5 horas</small>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="text-start ms-4 mt-5 mb-3">Análises Recentes</h3>
+      <div class="container">
+        <div class="card mb-3">
+          <div class="row g-0 align-items-center">
+            <div class="col-md-4">
+              <img src="https://aabnb.com.br/wp-content/uploads/2024/10/crescimento.economia.jpg" class="img-fluid rounded-start" alt="Imagem de exemplo">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title">Economia em Crescimento</h5>
+                <p class="card-text">Especialistas afirmam que a economia global apresenta sinais de recuperação após um longo período de retração.</p>
+                <p class="card-text"><small class="text-body-secondary">Publicado há 1 dia</small></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card mb-3">
+          <div class="row g-0 align-items-center">
+            <div class="col-md-4">
+              <img src="https://s2-g1.glbimg.com/liu__03Q106AlRnnczR2txmU9oE=/0x0:1377x753/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/C/g/d3QKGcT3AAAl04B2cmDg/captura-de-tela-2025-10-29-195442.jpg" class="img-fluid rounded-start" alt="Imagem de exemplo">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title">Avanços Tecnológicos</h5>
+                <p class="card-text">Novos dispositivos inteligentes prometem revolucionar a forma como interagimos com a tecnologia no dia a dia.</p>
+                <p class="card-text"><small class="text-body-secondary">Publicado há 3 horas</small></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card mb-3">
+          <div class="row g-0 align-items-center">
+            <div class="col-md-4">
+              <img src="https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/10/WhatsApp-Video-2025-10-28-at-06.09.59-frame-at-0m6s-e1761645104925.jpg?w=419&h=283&crop=0" class="img-fluid rounded-start" alt="Imagem de exemplo">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title">Confronto no Complexo da Penha</h5>
+                <p class="card-text">Relatórios recentes mostram mais de 100 indivíduos foram mortos, 4 policiais foram mortos em combate e 6 policiais ficaram feridos.</p>
+                <p class="card-text"><small class="text-body-secondary">Publicado há 4 dias</small></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="text-start ms-4 mt-5 mb-3">Notícias Anteriores</h3>
+      <div class="card-group mb-5">
+        <div class="card">
+          <img src="https://s2-g1.glbimg.com/WMBfnUzL2Klbqxl8e0m3RcJz8U0=/0x0:1030x621/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/X/q/tLHB07TpeAVFByxzw5aw/sergiobermudes2.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Advogado da viúva de Vladimir Herzog: quem foi Sergio Bermudes, jurista capixaba morto nesta segunda (27)</h5>
+            <p class="card-text">Natural de Cachoeiro de Itapemirim (ES), Sergio Bermudes doou R$ 1 milhão para a reconstrução de parte da cidade destruída por uma enchente em 2020.</p>
+          </div>
+          <div class="card-footer">
+            <small class="text-body-secondary">Publicado há 5 dias</small>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://s2-g1.glbimg.com/K7gklaasoFJBAB6j_4r27I6YiSE=/0x0:4074x2716/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/T/6/ajSk2nSQqZ3QcbAtKRaA/joao-gomes-19.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Show de João Gomes reúne 50 mil pessoas na Lapa, segundo Riotur; 10 pessoas são detidas pela PM</h5>
+            <p class="card-text">A Polícia Civil ainda apreendeu dois menores e prendeu um homem com mandado de prisão durante evento. O show gratuito na Lapa marcou a gravação de um novo DVD do artista pernambucano.</p>
+          </div>
+          <div class="card-footer">
+            <small class="text-body-secondary">Publicado há 4 dias</small>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://s2-g1.glbimg.com/ygu4NsWurJ5mjHVTNXxb1YRCiVs=/0x0:1200x674/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/4/Q/iDy9RlSOGBEnNi5oBpcA/imagem-cortada-67-.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Metrô terá biometria facial contra fraudes no Bilhete Único Intermunicipal</h5>
+            <p class="card-text">Secretaria de Estado de Transportes começou a instalar equipamentos na Central do Brasil nesta segunda-feira (27).</p>
+          </div>
+          <div class="card-footer">
+            <small class="text-body-secondary">Publicado há 5 dias</small>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+    <footer class="text-center py-3 mt-auto">
+      <h5>CN - ConectaNews</h5>
+      <p class="mb-0">&copy; Copyright by ConectaNews. All rights reserved.</p>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

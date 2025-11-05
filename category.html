@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conecta-News</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+      body {
+        background: url('https://us.123rf.com/450wm/peshkov/peshkov2205/peshkov220500160/185395508-creative-glowing-blue-breaking-news-pattern-background-with-globe-headline-communication-and.jpg') no-repeat center center fixed;
+        background-size: cover;
+      }
+
+      header {
+        background-color: #001a4d;
+      }
+
+      .navbar-brand {
+        font-weight: 600;
+        font-size: 1rem;
+        color: #fff !important;
+      }
+
+      .navbar-nav {
+        background-color: #fff;
+        border-radius: 30px;
+        padding: 6px 12px;
+      }
+
+      .nav-link {
+        color: #001a4d !important;
+        font-weight: 600;
+        text-transform: uppercase;
+        margin: 0 8px;
+        transition: color 0.3s ease;
+      }
+
+      .nav-link:hover {
+        color: #003399 !important;
+        text-decoration: underline;
+      }
+
+      .logo-area {
+        text-align: center;
+        margin-top: 40px;
+        margin-bottom: 40px;
+        color: #fff;
+        padding: 0 10px;
+      }
+
+      .logo-area h2 {
+        font-size: 2rem;
+        font-weight: 600;
+        letter-spacing: 2px;
+      }
+
+      .logo-area h1 {
+        font-size: 3rem;
+        font-weight: 800;
+        letter-spacing: 3px;
+      }
+
+      .logo-area p {
+        font-size: 1.1rem;
+        font-style: italic;
+      }
+
+      h3 {
+        color: #fff;
+        font-weight: 700;
+      }
+
+      h1, h2, h3 {
+        word-wrap: break-word;
+        text-align: center;
+      }
+
+      p {
+        font-size: clamp(0.9rem, 2vw, 1.1rem);
+      }
+
+      .card-group .card {
+        border: none;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+        margin: 0 10px;
+      }
+
+      .card-body {
+        color: #000;
+      }
+
+      .card-footer {
+        background-color: #fff;
+        border-top: none;
+      }
+
+      .card.mb-3 {
+        background-color: rgba(255,255,255,0.95);
+        border-radius: 10px;
+        box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+      }
+
+      .card-img-top {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+      }
+
+      /* tornar todo o card clicável e adicionar hover/focus visual */
+      .card-link { display: block; color: inherit; text-decoration: none; }
+      .card-link .card { transition: transform 0.25s ease, box-shadow 0.25s ease; cursor: pointer; overflow: hidden; }
+      .card-link:hover .card, .card-link:focus-visible .card { transform: translateY(-6px); box-shadow: 0 12px 30px rgba(0,0,0,0.35); }
+      .card-link:focus { outline: none; }
+      .card-link:focus-visible { box-shadow: 0 0 0 4px rgba(0,83,204,0.12); }
+
+      footer {
+        background-color: #001a4d;
+        color: #fff;
+      }
+    </style>
+  </head>
+
+  <body class="d-flex flex-column min-vh-100">
+
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark py-3">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">NotíciasConectaNews</a>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav">
+              <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+              <li class="nav-item"><a class="nav-link" href="category.html">CATEGORY</a></li>
+              <li class="nav-item"><a class="nav-link" href="search.html">SEARCH</a></li>
+              <li class="nav-item"><a class="nav-link" href="login.html">LOGIN</a></li>
+              <li class="nav-item"><a class="nav-link" href="profile.html">PROFILE</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container my-5">
+      <div class="logo-area">
+        <h1>Categoria de Notícias</h1>
+        <p>Aqui você pode navegar pelas categorias dos determinados assuntos que lhe interessa</p>
+      </div>
+      <div class="row text-center">
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <div class="card-body">
+            <a href="category-politica.html"><img src="https://brechando.com/wp-content/uploads/2019/02/politica.jpg" class="card-img-top" alt="Política"></a>
+            <a href="category-politica.html" class="text-decoration-none"><h5 class="card-title">Política</h5></a>
+            <p class="card-text">Últimas atualizações do cenário político nacional e internacional.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <div class="card-body">
+            <a href="category-economia.html"><img src="https://investidorsardinha.r7.com/wp-content/uploads/2021/07/economia-real-o-que-e-como-funciona-e-como-investir-1-1200x900.jpg" class="card-img-top" alt="Economia"></a>
+            <a href="category-economia.html" class="text-decoration-none"><h5 class="card-title">Economia</h5></a>
+            <p class="card-text">Informações sobre mercado, empresas e finanças.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <div class="card-body">
+            <a href="category-tecnologia.html"><img src="https://i0.wp.com/blog.portaleducacao.com.br/wp-content/uploads/2022/02/365-O-que-e%CC%81-tecnologia_.jpg?fit=740%2C416&ssl=1" class="card-img-top" alt="Tecnologia"></a>
+            <a href="category-tecnologia.html" class="text-decoration-none"><h5 class="card-title">Tecnologia</h5></a>
+            <p class="card-text">Novas tendências e inovações do mundo tech.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    </main>
+
+    <footer class="text-center py-3 mt-auto">
+      <h5>CN - ConectaNews</h5>
+      <p class="mb-0">&copy; Copyright by ConectaNews. All rights reserved.</p>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

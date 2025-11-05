@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConectaNews - Tecnologia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+        background: url('https://us.123rf.com/450wm/peshkov/peshkov2205/peshkov220500160/185395508-creative-glowing-blue-breaking-news-pattern-background-with-globe-headline-communication-and.jpg') no-repeat center center fixed;
+        background-size: cover;
+        }
+        header { background-color: #001a4d; }
+        .navbar-nav { background-color: #fff; border-radius: 30px; padding: 6px 12px; }
+        .nav-link { color: #001a4d !important; font-weight: 600; text-transform: uppercase; margin: 0 8px; transition: color 0.3s ease; }
+        .nav-link:hover { color: #003399 !important; text-decoration: underline; }
+        footer { background-color: #001a4d; color: #fff; }
+        .card { box-shadow: 0 4px 10px rgba(0,0,0,0.3); border-radius: 10px; }
+        .card-img-top { width: 100%; height: auto; object-fit: cover; }
+        h1, h2, h3 { word-wrap: break-word; text-align: center; }
+        p { font-size: clamp(0.9rem, 2vw, 1.1rem); }
+        .logo-area { text-align: center; margin-top: 40px; margin-bottom: 40px; color: #fff; padding: 0 10px; }
+        .card-link { display: block; color: inherit; text-decoration: none; }
+        .card-link .card { transition: transform 0.25s ease, box-shadow 0.25s ease; cursor: pointer; overflow: hidden; }
+        .card-link:hover .card, .card-link:focus-visible .card { transform: translateY(-6px); box-shadow: 0 12px 30px rgba(0,0,0,0.35); }
+        .card-link:focus { outline: none; }
+        .card-link:focus-visible { box-shadow: 0 0 0 4px rgba(0,83,204,0.12); }
+    </style>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+    
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark py-3">
+            <div class="container-fluid">
+            <a class="navbar-brand" href="#">NotíciasConectaNews</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+                <li class="nav-item"><a class="nav-link" href="category.html">CATEGORY</a></li>
+                <li class="nav-item"><a class="nav-link" href="search.html">SEARCH</a></li>
+                <li class="nav-item"><a class="nav-link" href="login.html">LOGIN</a></li>
+                <li class="nav-item"><a class="nav-link" href="profile.html">PROFILE</a></li>
+                </ul>
+            </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <div class="logo-area text-center text-white mb-5">
+        <h1>Tecnologia</h1>
+        <p>Últimas notícias do cenário tecnológico nacional e internacional</p>
+        </div>
+
+                <div class="row">
+                <div class="col-md-6 mb-4">
+                        <a class="card-link" href="article.html?id=4">
+                            <div class="card">
+                                <img src="https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/11/EDC_CPT_031125_IL_ROBO_DOMESTICO_frame_2918.jpeg?w=1200&h=675&crop=1" class="card-img-top" alt="Robô Neo">
+                                <div class="card-body">
+                                    <h5 class="card-title">Empresa americana lança robô que lava e passa roupas; conheça o Neo</h5>
+                                    <p class="card-text">Desenvolvido pela empresa 1X Technologies, o robô Neo usa inteligência artificial para realizar tarefas domésticas, mas ainda requer supervisão humana.</p>
+                                </div>
+                            </div>
+                        </a>
+                </div>
+
+                <div class="col-md-6 mb-4">
+                        <a class="card-link" href="article.html?id=5">
+                            <div class="card">
+                                <img src="https://s2-g1.glbimg.com/cotUCBq2VM6VnuJt98aGrYB4vZ8=/0x0:8011x5341/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/O/6/wLLEZWQS2WzCuyY0EB9g/afp-20251002-77jn29e-v1-highres-filesustechnologyaiinvestments.jpg" class="card-img-top" alt="OpenAI e AWS">
+                                <div class="card-body">
+                                    <h5 class="card-title">OpenAI pagará US$ 38 bilhões para ter infraestrutura da Amazon na corrida pela IA</h5>
+                                    <p class="card-text">Dona do ChatGPT faz contrato com a AWS, divisão de computação na nuvem da Amazon.</p>
+                                </div>
+                            </div>
+                        </a>
+                </div>
+                </div>
+    </main>
+
+    <footer class="text-center py-3 mt-auto">
+        <h5>CN - ConectaNews</h5>
+        <p class="mb-0">&copy; Copyright by ConectaNews. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

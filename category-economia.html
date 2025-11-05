@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConectaNews - Economia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+        background: url('https://us.123rf.com/450wm/peshkov/peshkov2205/peshkov220500160/185395508-creative-glowing-blue-breaking-news-pattern-background-with-globe-headline-communication-and.jpg') no-repeat center center fixed;
+        background-size: cover;
+        }
+        header { background-color: #001a4d; }
+        .navbar-nav { background-color: #fff; border-radius: 30px; padding: 6px 12px; }
+        .nav-link { color: #001a4d !important; font-weight: 600; text-transform: uppercase; margin: 0 8px; transition: color 0.3s ease; }
+        .nav-link:hover { color: #003399 !important; text-decoration: underline; }
+        footer { background-color: #001a4d; color: #fff; }
+        .card { box-shadow: 0 4px 10px rgba(0,0,0,0.3); border-radius: 10px; }
+        .card-img-top { width: 100%; height: auto; object-fit: cover; }
+        h1, h2, h3 { word-wrap: break-word; text-align: center; }
+        p { font-size: clamp(0.9rem, 2vw, 1.1rem); }
+        .logo-area { text-align: center; margin-top: 40px; margin-bottom: 40px; color: #fff; padding: 0 10px; }
+        .card-link { display: block; color: inherit; text-decoration: none; }
+        .card-link .card { transition: transform 0.25s ease, box-shadow 0.25s ease; cursor: pointer; overflow: hidden; }
+        .card-link:hover .card, .card-link:focus-visible .card { transform: translateY(-6px); box-shadow: 0 12px 30px rgba(0,0,0,0.35); }
+        .card-link:focus { outline: none; }
+        .card-link:focus-visible { box-shadow: 0 0 0 4px rgba(0,83,204,0.12); }
+    </style>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <header>
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+        <div class="container-fluid">
+        <a class="navbar-brand" href="#">NotíciasConectaNews</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+            <li class="nav-item"><a class="nav-link" href="category.html">CATEGORY</a></li>
+            <li class="nav-item"><a class="nav-link" href="search.html">SEARCH</a></li>
+            <li class="nav-item"><a class="nav-link" href="login.html">LOGIN</a></li>
+            <li class="nav-item"><a class="nav-link" href="profile.html">PROFILE</a></li>
+            </ul>
+        </div>
+        </div>
+    </nav>
+    </header>
+
+    <main class="container my-5">
+        <div class="logo-area text-center text-white mb-5">
+        <h1>Economia</h1>
+        <p>Últimas notícias do cenário de economia nacional e internacional</p>
+        </div>
+
+                <div class="row">
+                <div class="col-md-6 mb-4">
+                        <a class="card-link" href="article.html?id=2">
+                            <div class="card">
+                                <img src="https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/09/WhatsApp-Image-2025-09-29-at-22.27.16.jpeg?w=1200&h=900&crop=0" class="card-img-top" alt="Shutdown nos EUA">
+                                <div class="card-body">
+                                    <h5 class="card-title">Um mês de shutdown: entenda impactos da paralisação para a economia dos EUA</h5>
+                                    <p class="card-text">Estimativas projetaram que a paralisação do governo tenha reduzido permanentemente a produção da economia em pelo menos US$ 7 bilhões.</p>
+                                </div>
+                            </div>
+                        </a>
+                </div>
+
+                <div class="col-md-6 mb-4">
+                        <a class="card-link" href="article.html?id=3">
+                            <div class="card">
+                                <img src="https://s2-oglobo.glbimg.com/y455JaoFCQVPYcmGEYhbFXPncLo=/0x0:4500x3000/888x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2025/g/i/foAB3mT4yVnWrjQjzCBA/108463081-brasilia-df-11-10-2023-predio-do-ministerio-da-fazenda-na-esplanada-dos-ministerios-em.jpg" class="card-img-top" alt="Arrecadação com IOF">
+                                <div class="card-body">
+                                    <h5 class="card-title">Arrecadação com IOF cresce 15% neste ano com aumento da alíquota e deve ultrapassar previsão do governo de receitas extras</h5>
+                                    <p class="card-text">Medida foi implementada no final de maio para ajudar o governo a cumprir a meta fiscal.</p>
+                                </div>
+                            </div>
+                        </a>
+                </div>
+                </div>
+    </main>
+
+    <footer class="text-center py-3 mt-auto">
+        <h5>CN - ConectaNews</h5>
+        <p class="mb-0">&copy; Copyright by ConectaNews. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
